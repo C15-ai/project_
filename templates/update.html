@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postni tahrirlash</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f9fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 480px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #444;
+            font-size: 22px;
+        }
+
+        label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            background-color: #fafafa;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #a5b4fc;
+            background-color: #fff;
+        }
+
+        button {
+            width: 100%;
+            padding: 11px;
+            background-color: #a5b4fc;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #818cf8;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 12px;
+            font-size: 14px;
+            color: #777;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Postni tahrirlash</h1>
+
+        <form method="POST" action="/update">
+            <input type="hidden" name="id" value="{id}">
+
+            <label>Sarlavha</label>
+            <input type="text" name="title" value="{title}" required>
+
+            <label>Matn</label>
+            <textarea name="content" rows="6" required>{content}</textarea>
+
+            <button type="submit">Saqlash</button>
+        </form>
+
+        <a href="/" class="back-link">Orqaga</a>
+    </div>
+</body>
+</html>
